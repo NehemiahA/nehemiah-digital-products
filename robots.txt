@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://willowy-melba-99867d.netlify.app/sitemap.xml
